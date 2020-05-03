@@ -19,7 +19,7 @@
   "license": "MIT",
   "name": "netzun-backend",
   "scripts": {
-    "start": "babel-node -- index.js"
+    "start": "node init && babel-node -- index.js"
   },
   "version": "0.0.0"
 }
